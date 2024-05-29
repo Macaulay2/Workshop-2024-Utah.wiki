@@ -3,6 +3,16 @@ Group leaders can edit this wiki page to provide a description and background fo
 ## Complexes of sheaves
 **Leader: Keller VandeBogert (Notre Dame)**
 
+The general goal of the "complexes of sheaves" group is to extend current functionality for morphisms of sheaves to be compatible with the new type "Complex of Sheaves" over rings constructed as Proj of some homogeneous quotient ring. Currently morphisms of sheaves along with induced maps on cohomology are only implemented for projective varieties, so another direction for this group would be to work on implementing morphisms of sheaves to be compatible with the "NormalToricVarieties" type; this should be done in close communication with the "Toric Varieties" working group. Some concrete goals that we will be working toward are the following:
+
+* Having the types "Complex of Sheaves" and "Morphism of Complexes" (of sheaves) implemented along with checks for well-definedness.
+* Implementing all functionality that currently exists for complexes of modules for complexes of sheaves (such as tensor products, accessing differentials, mapping cones, homology, etc), and also being able to take sheaves associated to complexes of modules in a functorial way.
+* Compatibility of complexes of sheaves with cohomology and hypercohomology spectral sequences, and more generally having the capability to perform concrete computations in the derived category of sheaves (such a derived global sections functors/derived global Hom).
+* Implementing concrete and interesting examples of complexes of sheaves (such as Beilinson's resolution of the diagonal).
+
+By the end of the week, it would be nice to be able to give examples of complexes of sheaves whose hypercohomology spectral sequences have interesting page maps, and to see these page maps constructed explicitly.
+
+
 ## CYTools
 **Leaders: Liam McAllister (Cornell) and Mike Stillman (Cornell)**
 
