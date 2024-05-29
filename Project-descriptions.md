@@ -20,6 +20,11 @@ By the end of the week, it would be nice to be able to give examples of complexe
 
 **Leader: Michael Brown (Auburn)**
 
+By a theorem of Orlov, given a Calabi-Yau complete intersection X embedded in projective space with affine cone Spec(R), there is an equivalence of triangulated categories between the bounded derived category of X and the singularity category of R. This follows from Theorem 2.13 in the following paper:
+
+[Orlov - DERIVED CATEGORIES OF COHERENT SHEAVES AND TRIANGULATED
+CATEGORIES OF SINGULARITIES](https://arxiv.org/pdf/math/0503632)
+
 ## GL Invariants
 **Leader: Hunter Simper (Utah)**
 
