@@ -3,12 +3,12 @@ Group leaders can edit this wiki page to provide a description and background fo
 ### Complexes of sheaves
 **Leader: Keller VandeBogert (Notre Dame)**
 
-### CY Categories
-
-**Leader: Michael Brown (Auburn)**
-
 ### CYTools
 **Leaders: Liam McAllister (Cornell) and Mike Stilmman (Cornell)**
+
+### Derived categories of CY complete intersections and singularity categories
+
+**Leader: Michael Brown (Auburn)**
 
 ### GL Invariants
 **Leader: Hunter Simper (Utah)**
