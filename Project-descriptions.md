@@ -4,7 +4,7 @@ Group leaders can edit this wiki page to provide a description and background fo
 **Leader: Keller VandeBogert (Notre Dame)**
 
 ## CYTools
-**Leaders: Liam McAllister (Cornell) and Mike Stilmman (Cornell)**
+**Leaders: Liam McAllister (Cornell) and Mike Stillman (Cornell)**
 
 ## Derived categories of CY complete intersections and singularity categories
 
