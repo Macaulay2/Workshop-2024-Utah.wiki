@@ -6,7 +6,7 @@ Group leaders can edit this wiki page to provide a description and background fo
 ## CYTools
 **Leaders: Liam McAllister (Cornell) and Mike Stilmman (Cornell)**
 
-### Derived categories of CY complete intersections and singularity categories
+## Derived categories of CY complete intersections and singularity categories
 
 **Leader: Michael Brown (Auburn)**
 
