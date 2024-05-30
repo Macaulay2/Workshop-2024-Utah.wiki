@@ -29,6 +29,8 @@ By a theorem of Orlov, given a Calabi-Yau complete intersection X embedded in pr
 ## GL Invariants
 **Leader: Hunter Simper (Utah)**
 
+There is a natural action of GL_n x GL_m on a polynomial ring K[x_{i,j}]. The ideals which are invariant under this action were classified by De Concini, Eisendbud and Procesi and correspond to collections of partitions. The objective of this group is to create tools to go back and forth between ideals and partitions as well as other tools to assist in manipulating such ideals in Macaulay2.
+
 ## Number fields
 **Leader: Karl Schwede (Utah)**
 
