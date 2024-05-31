@@ -44,6 +44,16 @@ The goal of our group will be to create a package to implement and benchmark the
 ## Ruled Surfaces
 **Leader: Devlin Mallory (Utah)**
 
+The goal of this group is to implement some basic computations involving ruled surfaces (i.e., projectivizations of rank-2 vector bundles on curves). Ruled surfaces provide a tractable yet interesting class of varieties, which provide examples of many phenomena, some of which we hope to be able to see in Macaulay2. For example, they are the simplest varieties for which Kawamata Viehwig vanishing can fail in characteristic p; let's work this out explicitly in M2. Some specific goals or directions include:
+
+1. Provide a constructor that takes a vector bundle on a variety, and returns the projectivization of the vector bundle. We'll focus on the case of a rank-2 vector bundle on a curve, but depending on what we decide we can work in greater generality. 
+2. Given a projectivized vector bundle, describe it as a subvariety of ambient (multi)projective spaces, e.g., by finding very ample line bundles and describing the resulting embedding.
+3. If E is a vector bundle on a curve C, X = P(E), and E -> L is a surjection onto a line bundle, describe the resulting section C -> X of the projective bundle.
+4. Implement all the operations and calculations for ruled surfaces described in Chapter 5, Section 2 of Hartshorne. 
+5. Work out examples where Kawamata--Viehwig (or Kodaira) vanishing fails. This will also involve working with Tango bundles on curves.
+
+If you have other suggestions for what this package could or should do, please feel free to suggest them!
+
 ## Toric Varieties
 **Leader: Gregory G. Smith (Queen's)**
 
