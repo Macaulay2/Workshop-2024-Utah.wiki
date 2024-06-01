@@ -7,7 +7,7 @@ The general goal of the "complexes of sheaves" group is to extend current functi
 
 * Having the types "Complex of Sheaves" and "Morphism of Complexes" (of sheaves) implemented along with checks for well-definedness.
 * Implementing all functionality that currently exists for complexes of modules for complexes of sheaves (such as tensor products, accessing differentials, mapping cones, homology, etc), and also being able to take sheaves associated to complexes of modules in a functorial way.
-* Compatibility of complexes of sheaves with cohomology and hypercohomology spectral sequences, and more generally having the capability to perform concrete computations in the derived category of sheaves (such a derived global sections functors/derived global Hom).
+* Compatibility of complexes of sheaves with cohomology and hypercohomology spectral sequences, and more generally having the capability to perform concrete computations in the derived category of sheaves (such as derived global sections functors/derived global Hom).
 * Implementing concrete and interesting examples of complexes of sheaves (such as Beilinson's resolution of the diagonal).
 
 By the end of the week, it would be nice to be able to give examples of complexes of sheaves whose hypercohomology spectral sequences have interesting page maps, and to see these page maps constructed explicitly.
