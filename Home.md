@@ -7,3 +7,5 @@ The box on the right lists the pages --- use that to navigate. Note that as a me
 There are also various useful resources on the [M2 repository wiki](https://github.com/Macaulay2/M2/wiki), such as:
 - [Git Cheat Sheet](https://github.com/Macaulay2/M2/wiki/Git-for-Workshop-participants)
 - [Zulip Guide](https://github.com/Macaulay2/M2/wiki/Zulip-Guide)
+
+Check out ["git and other tips"](https://github.com/antonleykin/M2/wiki/%60git%60-and-other-tips) for an alternative `git` cheat sheet as well   tips on frequently used `emacs` shortcuts, tweaking `init.m2`, etc. 
