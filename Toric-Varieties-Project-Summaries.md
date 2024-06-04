@@ -15,7 +15,7 @@ Our goals are to implement a ToricLinearSeries type supporting construction from
 01 June 2024: (Griffin Edwards, Prajwal Samal, Noah Solomon, Jay Yang) Today we discussed what the data of a toric linear series is and implemented a basic constructor taking a list of monomials and giving a toric linear series in M2. We plan on implementing isWelldefined to check that the list defines a valid linear series.  
 
 ## Batyrev classification for smooth, complete toric varieties with Picard rank $3$
-### Members: Anna Natalie Chlopecki, Sean Grate, Thiago Holleben, Zhengning Hu, Rohan Joshi
+Members: Anna Natalie Chlopecki, Sean Grate, Thiago Holleben, Zhengning Hu, Rohan Joshi
 
 _Following the classification given by Batyrev ["On the classification of smooth projective toric varieties"], we hope to implement a constructor for such varieties. However, this classification says that all such toric varieties arise from such a construction, but it does not necessarily claim that the construction will always yield such a toric variety. We intend to also investigate if that direction is viable._
 
