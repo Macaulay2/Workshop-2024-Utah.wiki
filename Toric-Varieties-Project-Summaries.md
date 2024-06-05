@@ -1,8 +1,8 @@
 This page contains brief summaries of the projects worked on by the Toric Varieties Group in the Utah 2024 workshop. Each section may also include status updates from each of the days summarizing what was worked on.
 
-## Toric Varieties Project: (1) New Constructor for P(O_x(D_1) ... O_X(D_l))
+## Toric Varieties Project: (1) New Constructor for $\mathbb{P}(\mathscr{O}_X(D_1) \ldots \mathscr{O}_X(D_r))$
 
-Proposition 7.3.3 in Cox, Little, Schenck tells us how to construct the fan for a toric variety from the projectivization of the locally free sheaf of rank r+1 O_X(D_0) + O_X(D_1) + .. + O_X(D_r), for Cartier divisors D_0, D_1, ..., D_r.
+Proposition 7.3.3 in Cox, Little, Schenck tells us how to construct the fan for a toric variety from the projectivization of the locally free sheaf of rank $r+1, \mathscr{O}_X(D_0) + \mathscr{O}_X(D_1) + \ldots + \mathscr{O}_X(D_r)$, for Cartier divisors $D_0, D_1, \ldots, D_r$.
 
 01 June 2024: (Eduardo Torres Dávila, Nathaniel Gallup, Will Gilroy). We want to build a new constructor for Normal Toric Varieties in M2 which takes a list of divisors as input and outputs a normal toric variety, using the above idea. One of the current constructors takes a two lists of integers: one specifying the fan and another specifying the cones from the fan. And so we only need to compute the fan and the cones using Prop 7.3.3 in Cox, Little, Schenck.
 
